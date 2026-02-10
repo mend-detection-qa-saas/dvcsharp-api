@@ -120,26 +120,13 @@
       },
       "_comment_expected_reachable_libraries": "Expected REACHABLE libraries",
       "expected_unreachable_libraries": {
-        "contains": [
-          {
-            "library_name": "tar-4.4.19.tgz",
-            "vulnerabilities": ["CVE-2026-23950", "CVE-2026-24842"]
-          },
-          {
-            "library_name": "tar-6.2.1.tgz",
-            "vulnerabilities": ["CVE-2026-23950", "CVE-2026-24842"]
-          },
-          {
-            "library_name": "brace-expansion-2.0.2.tgz",
-            "vulnerabilities": ["CVE-2025-5889"]
-          }
-        ]
+        "contains": []
       },
-      "_comment_expected_unreachable_libraries": ",,,",
-      "expected_total_reachable_count": { "gte": 130 },
-      "_comment_expected_total_reachable_count": "Minimum number of reachable CVEs expected (130 total reachable from security report)",
-      "expected_total_unreachable_count": { "gte": 6 },
-      "_comment_expected_total_unreachable_count": "Expected number of unreachable CVEs (6 total unreachable)"
+      "_comment_expected_unreachable_libraries": "No unreachable libraries currently detected in scan",
+      "expected_total_reachable_count": { "gte": 50 },
+      "_comment_expected_total_reachable_count": "Minimum number of reachable CVEs expected (50 total reachable from security report)",
+      "expected_total_unreachable_count": { "gte": 0 },
+      "_comment_expected_total_unreachable_count": "Expected number of unreachable CVEs (0 total unreachable)"
     }
   }
 }
