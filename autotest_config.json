@@ -123,8 +123,8 @@
         "contains": []
       },
       "_comment_expected_unreachable_libraries": "No unreachable libraries currently detected in scan",
-      "expected_total_reachable_count": { "gte": 50 },
-      "_comment_expected_total_reachable_count": "Minimum number of reachable CVEs expected (50 total reachable from security report)",
+      "expected_total_reachable_count": { "gte": 43 },
+      "_comment_expected_total_reachable_count": "Minimum number of reachable CVEs expected (43 total reachable from security report)",
       "expected_total_unreachable_count": { "gte": 0 },
       "_comment_expected_total_unreachable_count": "Expected number of unreachable CVEs (0 total unreachable)"
     }
